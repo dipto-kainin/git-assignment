@@ -1,2 +1,3 @@
 Diptodeep Biswas
 Kolkata
+Skill: JavaScript , MongoDB , SQL
